@@ -1,0 +1,6 @@
+.DS_Store
+.godot/
+__pycache__/
+export_credentials.cfg
+.env*
+/game/models/**/*_Image_[0-9]*.png*

@@ -1,0 +1,1117 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://models/workshop/stand.glb" id="stand"]
+[ext_resource type="Script" path="res://scripts/armillary.gd" id="rings"]
+[ext_resource type="PackedScene" path="res://models/workshop/cabinet.glb" id="cabinet"]
+[ext_resource type="PackedScene" path="res://models/workshop/cloche.glb" id="cloche"]
+[ext_resource type="PackedScene" path="res://models/workshop/vine.glb" id="vine"]
+[ext_resource type="PackedScene" path="res://models/workshop/scope.glb" id="scope"]
+[ext_resource type="PackedScene" path="res://models/workshop/window.glb" id="window"]
+[ext_resource type="PackedScene" path="res://models/workshop/lantern.glb" id="lantern"]
+[ext_resource type="PackedScene" path="res://models/workshop/oxblood_book.glb" id="oxblood_book"]
+[ext_resource type="PackedScene" path="res://models/workshop/teal_book.glb" id="teal_book"]
+
+[sub_resource type="StandardMaterial3D" id="Clay55"]
+albedo_color = Color(0.26841,0.26841,0.26841,1)
+roughness = 0.83
+
+[sub_resource type="StandardMaterial3D" id="Clay56"]
+albedo_color = Color(0.27926,0.27926,0.27926,1)
+roughness = 0.83
+
+[sub_resource type="StandardMaterial3D" id="Clay57"]
+albedo_color = Color(0.29035,0.29035,0.29035,1)
+roughness = 0.83
+
+[sub_resource type="StandardMaterial3D" id="Clay44"]
+albedo_color = Color(0.16428,0.16428,0.16428,1)
+roughness = 0.83
+
+[sub_resource type="StandardMaterial3D" id="Clay32"]
+albedo_color = Color(0.08153,0.08153,0.08153,1)
+roughness = 0.83
+
+[sub_resource type="StandardMaterial3D" id="Clay36"]
+albedo_color = Color(0.10565,0.10565,0.10565,1)
+roughness = 0.83
+
+[sub_resource type="StandardMaterial3D" id="Clay77"]
+albedo_color = Color(0.56270,0.56270,0.56270,1)
+roughness = 0.83
+
+[sub_resource type="StandardMaterial3D" id="Clay37"]
+albedo_color = Color(0.11221,0.11221,0.11221,1)
+roughness = 0.83
+
+[sub_resource type="StandardMaterial3D" id="Clay72"]
+albedo_color = Color(0.48544,0.48544,0.48544,1)
+roughness = 0.28
+
+[sub_resource type="StandardMaterial3D" id="Clay45"]
+albedo_color = Color(0.17261,0.17261,0.17261,1)
+roughness = 0.83
+
+[sub_resource type="StandardMaterial3D" id="Clay53"]
+albedo_color = Color(0.24740,0.24740,0.24740,1)
+roughness = 0.83
+
+[sub_resource type="BoxMesh" id="Mesh0"]
+material = SubResource("Clay55")
+size = Vector3(1,1,1)
+
+[sub_resource type="BoxMesh" id="Mesh1"]
+material = SubResource("Clay56")
+size = Vector3(1,1,1)
+
+[sub_resource type="BoxMesh" id="Mesh2"]
+material = SubResource("Clay57")
+size = Vector3(1,1,1)
+
+[sub_resource type="BoxMesh" id="Mesh3"]
+material = SubResource("Clay44")
+size = Vector3(1,1,1)
+
+[sub_resource type="BoxMesh" id="Mesh4"]
+material = SubResource("Clay32")
+size = Vector3(1,1,1)
+
+[sub_resource type="BoxMesh" id="Mesh5"]
+material = SubResource("Clay36")
+size = Vector3(1,1,1)
+
+[sub_resource type="BoxMesh" id="Mesh11"]
+material = SubResource("Clay77")
+size = Vector3(1,1,1)
+
+[sub_resource type="TorusMesh" id="Mesh12"]
+material = SubResource("Clay44")
+inner_radius = 0.10800
+outer_radius = 0.12600
+rings = 48
+ring_segments = 8
+
+[sub_resource type="TorusMesh" id="Mesh13"]
+material = SubResource("Clay44")
+inner_radius = 0.22500
+outer_radius = 0.24300
+rings = 48
+ring_segments = 8
+
+[sub_resource type="TorusMesh" id="Mesh14"]
+material = SubResource("Clay44")
+inner_radius = 0.30600
+outer_radius = 0.32400
+rings = 48
+ring_segments = 8
+
+[sub_resource type="SphereMesh" id="Mesh15"]
+material = SubResource("Clay37")
+radius = 1
+height = 2
+radial_segments = 16
+rings = 8
+
+[sub_resource type="SphereMesh" id="Mesh16"]
+material = SubResource("Clay72")
+radius = 1
+height = 2
+radial_segments = 16
+rings = 8
+
+[sub_resource type="CylinderMesh" id="Mesh31"]
+material = SubResource("Clay45")
+top_radius = 1.00000
+bottom_radius = 1
+height = 1
+radial_segments = 10
+rings = 0
+
+[sub_resource type="SphereMesh" id="Mesh32"]
+material = SubResource("Clay53")
+radius = 1
+height = 2
+radial_segments = 16
+rings = 8
+
+[sub_resource type="StandardMaterial3D" id="Brass"]
+albedo_color = Color(0.45079, 0.23074, 0.07036, 1)
+roughness = 0.41
+metallic = 0.48
+
+[sub_resource type="StandardMaterial3D" id="Indigo"]
+albedo_color = Color(0.03071, 0.04092, 0.08866, 1)
+roughness = 0.72
+
+[sub_resource type="StandardMaterial3D" id="Moss"]
+albedo_color = Color(0.13014, 0.22697, 0.11954, 1)
+roughness = 0.72
+
+[sub_resource type="StandardMaterial3D" id="Parchment"]
+albedo_color = Color(0.73791, 0.55834, 0.32314, 1)
+roughness = 0.72
+
+[sub_resource type="StandardMaterial3D" id="Walnut"]
+albedo_color = Color(0.14126, 0.06301, 0.03560, 1)
+roughness = 0.72
+
+[node name="WatchmakersWorkshop" type="Node3D"]
+
+[node name="Worktable" type="Node3D" parent="."]
+position = Vector3(0.000000,0.000000,0.000000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+[node name="TablePlank" type="MeshInstance3D" parent="Worktable"]
+material_override = SubResource("Walnut")
+position = Vector3(0.000000,-0.130000,-4.500000)
+mesh = SubResource("Mesh0")
+scale = Vector3(17.000000,0.250000,0.837000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="TablePlank2" type="MeshInstance3D" parent="Worktable"]
+material_override = SubResource("Walnut")
+position = Vector3(0.000000,-0.130000,-3.660000)
+mesh = SubResource("Mesh1")
+scale = Vector3(17.000000,0.250000,0.837000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="TablePlank3" type="MeshInstance3D" parent="Worktable"]
+material_override = SubResource("Walnut")
+position = Vector3(0.000000,-0.130000,-2.820000)
+mesh = SubResource("Mesh2")
+scale = Vector3(17.000000,0.250000,0.837000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="TablePlank4" type="MeshInstance3D" parent="Worktable"]
+material_override = SubResource("Walnut")
+position = Vector3(0.000000,-0.130000,-1.980000)
+mesh = SubResource("Mesh0")
+scale = Vector3(17.000000,0.250000,0.837000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="TablePlank5" type="MeshInstance3D" parent="Worktable"]
+material_override = SubResource("Walnut")
+position = Vector3(0.000000,-0.130000,-1.140000)
+mesh = SubResource("Mesh1")
+scale = Vector3(17.000000,0.250000,0.837000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="TablePlank6" type="MeshInstance3D" parent="Worktable"]
+material_override = SubResource("Walnut")
+position = Vector3(0.000000,-0.130000,-0.300000)
+mesh = SubResource("Mesh2")
+scale = Vector3(17.000000,0.250000,0.837000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="TablePlank7" type="MeshInstance3D" parent="Worktable"]
+material_override = SubResource("Walnut")
+position = Vector3(0.000000,-0.130000,0.540000)
+mesh = SubResource("Mesh0")
+scale = Vector3(17.000000,0.250000,0.837000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="TablePlank8" type="MeshInstance3D" parent="Worktable"]
+material_override = SubResource("Walnut")
+position = Vector3(0.000000,-0.130000,1.380000)
+mesh = SubResource("Mesh1")
+scale = Vector3(17.000000,0.250000,0.837000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="TablePlank9" type="MeshInstance3D" parent="Worktable"]
+material_override = SubResource("Walnut")
+position = Vector3(0.000000,-0.130000,2.220000)
+mesh = SubResource("Mesh2")
+scale = Vector3(17.000000,0.250000,0.837000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="TablePlank10" type="MeshInstance3D" parent="Worktable"]
+material_override = SubResource("Walnut")
+position = Vector3(0.000000,-0.130000,3.060000)
+mesh = SubResource("Mesh0")
+scale = Vector3(17.000000,0.250000,0.837000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="TablePlank11" type="MeshInstance3D" parent="Worktable"]
+material_override = SubResource("Walnut")
+position = Vector3(0.000000,-0.130000,3.900000)
+mesh = SubResource("Mesh1")
+scale = Vector3(17.000000,0.250000,0.837000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="BackWall" type="Node3D" parent="."]
+position = Vector3(0.000000,0.000000,0.000000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+[node name="Plaster" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Indigo")
+position = Vector3(0.000000,4.400000,-5.800000)
+mesh = SubResource("Mesh3")
+scale = Vector3(21.000000,9.000000,0.300000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="Timber" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Walnut")
+position = Vector3(-8.000000,4.500000,-5.520000)
+mesh = SubResource("Mesh4")
+scale = Vector3(0.240000,9.000000,0.220000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="Timber2" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Walnut")
+position = Vector3(-3.300000,4.500000,-5.520000)
+mesh = SubResource("Mesh4")
+scale = Vector3(0.240000,9.000000,0.220000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="Timber3" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Walnut")
+position = Vector3(2.500000,4.500000,-5.520000)
+mesh = SubResource("Mesh4")
+scale = Vector3(0.240000,9.000000,0.220000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="Timber4" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Walnut")
+position = Vector3(7.600000,4.500000,-5.520000)
+mesh = SubResource("Mesh4")
+scale = Vector3(0.240000,9.000000,0.220000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="Lintel" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Walnut")
+position = Vector3(0.000000,1.100000,-5.520000)
+mesh = SubResource("Mesh5")
+scale = Vector3(20.000000,0.230000,0.240000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="Lintel2" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Walnut")
+position = Vector3(0.000000,6.700000,-5.520000)
+mesh = SubResource("Mesh5")
+scale = Vector3(20.000000,0.230000,0.240000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="DrawingPaper" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Parchment")
+position = Vector3(2.000000,4.900000,-5.290000)
+mesh = SubResource("Mesh11")
+scale = Vector3(0.900000,1.120000,0.020000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="InkOrbit" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Indigo")
+position = Vector3(2.000000,4.900000,-5.275000)
+mesh = SubResource("Mesh12")
+scale = Vector3(1.000000,1.000000,1.000000)
+rotation = Vector3(1.570796,0.000000,0.000000)
+
+
+[node name="InkOrbit2" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Indigo")
+position = Vector3(2.000000,4.900000,-5.275000)
+mesh = SubResource("Mesh13")
+scale = Vector3(1.000000,1.000000,1.000000)
+rotation = Vector3(1.570796,0.000000,0.000000)
+
+
+[node name="InkOrbit3" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Indigo")
+position = Vector3(2.000000,4.900000,-5.275000)
+mesh = SubResource("Mesh14")
+scale = Vector3(1.000000,1.000000,1.000000)
+rotation = Vector3(1.570796,0.000000,0.000000)
+
+
+[node name="InkStar" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Indigo")
+position = Vector3(2.288000,4.900000,-5.257000)
+mesh = SubResource("Mesh15")
+scale = Vector3(0.024000,0.024000,0.011000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="InkStar2" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Indigo")
+position = Vector3(1.787631,5.094533,-5.257000)
+mesh = SubResource("Mesh15")
+scale = Vector3(0.024000,0.024000,0.011000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="InkStar3" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Indigo")
+position = Vector3(2.025200,4.613105,-5.257000)
+mesh = SubResource("Mesh15")
+scale = Vector3(0.024000,0.024000,0.011000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="InkStar4" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Indigo")
+position = Vector3(2.175205,5.128576,-5.257000)
+mesh = SubResource("Mesh15")
+scale = Vector3(0.024000,0.024000,0.011000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="InkStar5" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Indigo")
+position = Vector3(1.716410,4.849794,-5.257000)
+mesh = SubResource("Mesh15")
+scale = Vector3(0.024000,0.024000,0.011000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="Pin" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Brass")
+position = Vector3(2.000000,5.404000,-5.262000)
+mesh = SubResource("Mesh16")
+scale = Vector3(0.035000,0.035000,0.025000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="DrawingPaper2" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Parchment")
+position = Vector3(3.450000,4.100000,-5.290000)
+mesh = SubResource("Mesh11")
+scale = Vector3(0.900000,1.120000,0.020000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="InkOrbit4" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Indigo")
+position = Vector3(3.450000,4.100000,-5.275000)
+mesh = SubResource("Mesh12")
+scale = Vector3(1.000000,1.000000,1.000000)
+rotation = Vector3(1.570796,0.000000,0.000000)
+
+
+[node name="InkOrbit5" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Indigo")
+position = Vector3(3.450000,4.100000,-5.275000)
+mesh = SubResource("Mesh13")
+scale = Vector3(1.000000,1.000000,1.000000)
+rotation = Vector3(1.570796,0.000000,0.000000)
+
+
+[node name="InkOrbit6" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Indigo")
+position = Vector3(3.450000,4.100000,-5.275000)
+mesh = SubResource("Mesh14")
+scale = Vector3(1.000000,1.000000,1.000000)
+rotation = Vector3(1.570796,0.000000,0.000000)
+
+
+[node name="InkStar6" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Indigo")
+position = Vector3(3.738000,4.100000,-5.257000)
+mesh = SubResource("Mesh15")
+scale = Vector3(0.024000,0.024000,0.011000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="InkStar7" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Indigo")
+position = Vector3(3.237631,4.294533,-5.257000)
+mesh = SubResource("Mesh15")
+scale = Vector3(0.024000,0.024000,0.011000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="InkStar8" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Indigo")
+position = Vector3(3.475200,3.813105,-5.257000)
+mesh = SubResource("Mesh15")
+scale = Vector3(0.024000,0.024000,0.011000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="InkStar9" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Indigo")
+position = Vector3(3.625205,4.328576,-5.257000)
+mesh = SubResource("Mesh15")
+scale = Vector3(0.024000,0.024000,0.011000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="InkStar10" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Indigo")
+position = Vector3(3.166410,4.049794,-5.257000)
+mesh = SubResource("Mesh15")
+scale = Vector3(0.024000,0.024000,0.011000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="Pin2" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Brass")
+position = Vector3(3.450000,4.604000,-5.262000)
+mesh = SubResource("Mesh16")
+scale = Vector3(0.035000,0.035000,0.025000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="DrawingPaper3" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Parchment")
+position = Vector3(2.750000,3.150000,-5.290000)
+mesh = SubResource("Mesh11")
+scale = Vector3(0.900000,1.120000,0.020000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="InkOrbit7" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Indigo")
+position = Vector3(2.750000,3.150000,-5.275000)
+mesh = SubResource("Mesh12")
+scale = Vector3(1.000000,1.000000,1.000000)
+rotation = Vector3(1.570796,0.000000,0.000000)
+
+
+[node name="InkOrbit8" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Indigo")
+position = Vector3(2.750000,3.150000,-5.275000)
+mesh = SubResource("Mesh13")
+scale = Vector3(1.000000,1.000000,1.000000)
+rotation = Vector3(1.570796,0.000000,0.000000)
+
+
+[node name="InkOrbit9" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Indigo")
+position = Vector3(2.750000,3.150000,-5.275000)
+mesh = SubResource("Mesh14")
+scale = Vector3(1.000000,1.000000,1.000000)
+rotation = Vector3(1.570796,0.000000,0.000000)
+
+
+[node name="InkStar11" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Indigo")
+position = Vector3(3.038000,3.150000,-5.257000)
+mesh = SubResource("Mesh15")
+scale = Vector3(0.024000,0.024000,0.011000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="InkStar12" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Indigo")
+position = Vector3(2.537631,3.344533,-5.257000)
+mesh = SubResource("Mesh15")
+scale = Vector3(0.024000,0.024000,0.011000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="InkStar13" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Indigo")
+position = Vector3(2.775200,2.863105,-5.257000)
+mesh = SubResource("Mesh15")
+scale = Vector3(0.024000,0.024000,0.011000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="InkStar14" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Indigo")
+position = Vector3(2.925205,3.378576,-5.257000)
+mesh = SubResource("Mesh15")
+scale = Vector3(0.024000,0.024000,0.011000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="InkStar15" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Indigo")
+position = Vector3(2.466410,3.099794,-5.257000)
+mesh = SubResource("Mesh15")
+scale = Vector3(0.024000,0.024000,0.011000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="Pin3" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Brass")
+position = Vector3(2.750000,3.654000,-5.262000)
+mesh = SubResource("Mesh16")
+scale = Vector3(0.035000,0.035000,0.025000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="DrawingPaper4" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Parchment")
+position = Vector3(3.400000,5.650000,-5.290000)
+mesh = SubResource("Mesh11")
+scale = Vector3(0.900000,1.120000,0.020000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="InkOrbit10" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Indigo")
+position = Vector3(3.400000,5.650000,-5.275000)
+mesh = SubResource("Mesh12")
+scale = Vector3(1.000000,1.000000,1.000000)
+rotation = Vector3(1.570796,0.000000,0.000000)
+
+
+[node name="InkOrbit11" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Indigo")
+position = Vector3(3.400000,5.650000,-5.275000)
+mesh = SubResource("Mesh13")
+scale = Vector3(1.000000,1.000000,1.000000)
+rotation = Vector3(1.570796,0.000000,0.000000)
+
+
+[node name="InkOrbit12" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Indigo")
+position = Vector3(3.400000,5.650000,-5.275000)
+mesh = SubResource("Mesh14")
+scale = Vector3(1.000000,1.000000,1.000000)
+rotation = Vector3(1.570796,0.000000,0.000000)
+
+
+[node name="InkStar16" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Indigo")
+position = Vector3(3.688000,5.650000,-5.257000)
+mesh = SubResource("Mesh15")
+scale = Vector3(0.024000,0.024000,0.011000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="InkStar17" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Indigo")
+position = Vector3(3.187631,5.844533,-5.257000)
+mesh = SubResource("Mesh15")
+scale = Vector3(0.024000,0.024000,0.011000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="InkStar18" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Indigo")
+position = Vector3(3.425200,5.363105,-5.257000)
+mesh = SubResource("Mesh15")
+scale = Vector3(0.024000,0.024000,0.011000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="InkStar19" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Indigo")
+position = Vector3(3.575205,5.878576,-5.257000)
+mesh = SubResource("Mesh15")
+scale = Vector3(0.024000,0.024000,0.011000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="InkStar20" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Indigo")
+position = Vector3(3.116410,5.599794,-5.257000)
+mesh = SubResource("Mesh15")
+scale = Vector3(0.024000,0.024000,0.011000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="Pin4" type="MeshInstance3D" parent="BackWall"]
+material_override = SubResource("Brass")
+position = Vector3(3.400000,6.154000,-5.262000)
+mesh = SubResource("Mesh16")
+scale = Vector3(0.035000,0.035000,0.025000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="ApothecaryCabinet" type="Node3D" parent="."]
+position = Vector3(-4.000000,0.000000,-3.600000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+[node name="TrailingVine" type="Node3D" parent="BackWall"]
+position = Vector3(-4.150000,6.700000,-4.450000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+[node name="Stem" type="Node3D" parent="BackWall/TrailingVine"]
+position = Vector3(0.000000,-0.171000,0.081000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+[node name="Rod" type="MeshInstance3D" parent="BackWall/TrailingVine/Stem"]
+material_override = SubResource("Moss")
+position = Vector3(0.000000,0.000000,0.000000)
+mesh = SubResource("Mesh31")
+scale = Vector3(0.028800,0.378428,0.028800)
+rotation = Vector3(2.699218,0.000000,0.000000)
+
+
+[node name="Leaf" type="MeshInstance3D" parent="BackWall/TrailingVine"]
+material_override = SubResource("Moss")
+position = Vector3(0.216000,-0.342000,0.162000)
+mesh = SubResource("Mesh32")
+scale = Vector3(0.306000,0.117000,0.162000)
+rotation = Vector3(0.000000,0.150000,-0.600000)
+
+
+[node name="Stem2" type="Node3D" parent="BackWall/TrailingVine"]
+position = Vector3(0.090387,-0.513000,0.124764)
+rotation = Vector3(0.000000,1.961568,0.000000)
+
+[node name="Rod" type="MeshInstance3D" parent="BackWall/TrailingVine/Stem2"]
+material_override = SubResource("Moss")
+position = Vector3(0.000000,0.000000,0.000000)
+mesh = SubResource("Mesh31")
+scale = Vector3(0.028800,0.393940,0.028800)
+rotation = Vector3(2.622262,0.000000,0.000000)
+
+
+[node name="Leaf2" type="MeshInstance3D" parent="BackWall/TrailingVine"]
+material_override = SubResource("Moss")
+position = Vector3(-0.035226,-0.684000,0.087529)
+mesh = SubResource("Mesh32")
+scale = Vector3(0.306000,0.117000,0.162000)
+rotation = Vector3(0.000000,0.150000,0.600000)
+
+
+[node name="Stem3" type="Node3D" parent="BackWall/TrailingVine"]
+position = Vector3(0.216333,-0.855000,0.010057)
+rotation = Vector3(0.000000,2.711284,0.000000)
+
+[node name="Rod" type="MeshInstance3D" parent="BackWall/TrailingVine/Stem3"]
+material_override = SubResource("Moss")
+position = Vector3(0.000000,0.000000,0.000000)
+mesh = SubResource("Mesh31")
+scale = Vector3(0.028800,0.382138,0.028800)
+rotation = Vector3(2.679146,0.000000,0.000000)
+
+
+[node name="Leaf3" type="MeshInstance3D" parent="BackWall/TrailingVine"]
+material_override = SubResource("Moss")
+position = Vector3(0.467893,-1.026000,-0.067416)
+mesh = SubResource("Mesh32")
+scale = Vector3(0.306000,0.117000,0.162000)
+rotation = Vector3(0.000000,0.150000,-0.600000)
+
+
+[node name="Stem4" type="Node3D" parent="BackWall/TrailingVine"]
+position = Vector3(0.211055,-1.197000,-0.113897)
+rotation = Vector3(0.000000,-2.420736,0.000000)
+
+[node name="Rod" type="MeshInstance3D" parent="BackWall/TrailingVine/Stem4"]
+material_override = SubResource("Moss")
+position = Vector3(0.000000,0.000000,0.000000)
+mesh = SubResource("Mesh31")
+scale = Vector3(0.028800,0.363699,0.028800)
+rotation = Vector3(2.794418,0.000000,0.000000)
+
+
+[node name="Leaf4" type="MeshInstance3D" parent="BackWall/TrailingVine"]
+material_override = SubResource("Moss")
+position = Vector3(-0.045783,-1.368000,-0.160379)
+mesh = SubResource("Mesh32")
+scale = Vector3(0.306000,0.117000,0.162000)
+rotation = Vector3(0.000000,0.150000,0.600000)
+
+
+[node name="Stem5" type="Node3D" parent="BackWall/TrailingVine"]
+position = Vector3(0.077753,-1.539000,-0.133135)
+rotation = Vector3(0.000000,-1.284256,0.000000)
+
+[node name="Rod" type="MeshInstance3D" parent="BackWall/TrailingVine/Stem5"]
+material_override = SubResource("Moss")
+position = Vector3(0.000000,0.000000,0.000000)
+mesh = SubResource("Mesh31")
+scale = Vector3(0.028800,0.392595,0.028800)
+rotation = Vector3(2.628288,0.000000,0.000000)
+
+
+[node name="Leaf5" type="MeshInstance3D" parent="BackWall/TrailingVine"]
+material_override = SubResource("Moss")
+position = Vector3(0.201290,-1.710000,-0.105890)
+mesh = SubResource("Mesh32")
+scale = Vector3(0.306000,0.117000,0.162000)
+rotation = Vector3(0.000000,0.150000,-0.600000)
+
+
+[node name="Stem6" type="Node3D" parent="BackWall/TrailingVine"]
+position = Vector3(-0.102712,-1.881000,-0.029968)
+rotation = Vector3(0.000000,-0.858959,0.000000)
+
+[node name="Rod" type="MeshInstance3D" parent="BackWall/TrailingVine/Stem6"]
+material_override = SubResource("Moss")
+position = Vector3(0.000000,0.000000,0.000000)
+mesh = SubResource("Mesh31")
+scale = Vector3(0.028800,0.413519,0.028800)
+rotation = Vector3(2.544632,0.000000,0.000000)
+
+
+[node name="Leaf6" type="MeshInstance3D" parent="BackWall/TrailingVine"]
+material_override = SubResource("Moss")
+position = Vector3(-0.406714,-2.052000,0.045953)
+mesh = SubResource("Mesh32")
+scale = Vector3(0.306000,0.117000,0.162000)
+rotation = Vector3(0.000000,0.150000,0.600000)
+
+
+[node name="TrailingVine2" type="Node3D" parent="BackWall"]
+position = Vector3(-3.770000,6.700000,-4.450000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+[node name="Stem" type="Node3D" parent="BackWall/TrailingVine2"]
+position = Vector3(0.000000,-0.171000,0.081000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+[node name="Rod" type="MeshInstance3D" parent="BackWall/TrailingVine2/Stem"]
+material_override = SubResource("Moss")
+position = Vector3(0.000000,0.000000,0.000000)
+mesh = SubResource("Mesh31")
+scale = Vector3(0.028800,0.378428,0.028800)
+rotation = Vector3(2.699218,0.000000,0.000000)
+
+
+[node name="Leaf" type="MeshInstance3D" parent="BackWall/TrailingVine2"]
+material_override = SubResource("Moss")
+position = Vector3(0.216000,-0.342000,0.162000)
+mesh = SubResource("Mesh32")
+scale = Vector3(0.306000,0.117000,0.162000)
+rotation = Vector3(0.000000,0.150000,-0.600000)
+
+
+[node name="Stem2" type="Node3D" parent="BackWall/TrailingVine2"]
+position = Vector3(0.090387,-0.513000,0.124764)
+rotation = Vector3(0.000000,1.961568,0.000000)
+
+[node name="Rod" type="MeshInstance3D" parent="BackWall/TrailingVine2/Stem2"]
+material_override = SubResource("Moss")
+position = Vector3(0.000000,0.000000,0.000000)
+mesh = SubResource("Mesh31")
+scale = Vector3(0.028800,0.393940,0.028800)
+rotation = Vector3(2.622262,0.000000,0.000000)
+
+
+[node name="Leaf2" type="MeshInstance3D" parent="BackWall/TrailingVine2"]
+material_override = SubResource("Moss")
+position = Vector3(-0.035226,-0.684000,0.087529)
+mesh = SubResource("Mesh32")
+scale = Vector3(0.306000,0.117000,0.162000)
+rotation = Vector3(0.000000,0.150000,0.600000)
+
+
+[node name="Stem3" type="Node3D" parent="BackWall/TrailingVine2"]
+position = Vector3(0.216333,-0.855000,0.010057)
+rotation = Vector3(0.000000,2.711284,0.000000)
+
+[node name="Rod" type="MeshInstance3D" parent="BackWall/TrailingVine2/Stem3"]
+material_override = SubResource("Moss")
+position = Vector3(0.000000,0.000000,0.000000)
+mesh = SubResource("Mesh31")
+scale = Vector3(0.028800,0.382138,0.028800)
+rotation = Vector3(2.679146,0.000000,0.000000)
+
+
+[node name="Leaf3" type="MeshInstance3D" parent="BackWall/TrailingVine2"]
+material_override = SubResource("Moss")
+position = Vector3(0.467893,-1.026000,-0.067416)
+mesh = SubResource("Mesh32")
+scale = Vector3(0.306000,0.117000,0.162000)
+rotation = Vector3(0.000000,0.150000,-0.600000)
+
+
+[node name="Stem4" type="Node3D" parent="BackWall/TrailingVine2"]
+position = Vector3(0.211055,-1.197000,-0.113897)
+rotation = Vector3(0.000000,-2.420736,0.000000)
+
+[node name="Rod" type="MeshInstance3D" parent="BackWall/TrailingVine2/Stem4"]
+material_override = SubResource("Moss")
+position = Vector3(0.000000,0.000000,0.000000)
+mesh = SubResource("Mesh31")
+scale = Vector3(0.028800,0.363699,0.028800)
+rotation = Vector3(2.794418,0.000000,0.000000)
+
+
+[node name="Leaf4" type="MeshInstance3D" parent="BackWall/TrailingVine2"]
+material_override = SubResource("Moss")
+position = Vector3(-0.045783,-1.368000,-0.160379)
+mesh = SubResource("Mesh32")
+scale = Vector3(0.306000,0.117000,0.162000)
+rotation = Vector3(0.000000,0.150000,0.600000)
+
+
+[node name="Stem5" type="Node3D" parent="BackWall/TrailingVine2"]
+position = Vector3(0.077753,-1.539000,-0.133135)
+rotation = Vector3(0.000000,-1.284256,0.000000)
+
+[node name="Rod" type="MeshInstance3D" parent="BackWall/TrailingVine2/Stem5"]
+material_override = SubResource("Moss")
+position = Vector3(0.000000,0.000000,0.000000)
+mesh = SubResource("Mesh31")
+scale = Vector3(0.028800,0.392595,0.028800)
+rotation = Vector3(2.628288,0.000000,0.000000)
+
+
+[node name="Leaf5" type="MeshInstance3D" parent="BackWall/TrailingVine2"]
+material_override = SubResource("Moss")
+position = Vector3(0.201290,-1.710000,-0.105890)
+mesh = SubResource("Mesh32")
+scale = Vector3(0.306000,0.117000,0.162000)
+rotation = Vector3(0.000000,0.150000,-0.600000)
+
+
+[node name="Stem6" type="Node3D" parent="BackWall/TrailingVine2"]
+position = Vector3(-0.102712,-1.881000,-0.029968)
+rotation = Vector3(0.000000,-0.858959,0.000000)
+
+[node name="Rod" type="MeshInstance3D" parent="BackWall/TrailingVine2/Stem6"]
+material_override = SubResource("Moss")
+position = Vector3(0.000000,0.000000,0.000000)
+mesh = SubResource("Mesh31")
+scale = Vector3(0.028800,0.413519,0.028800)
+rotation = Vector3(2.544632,0.000000,0.000000)
+
+
+[node name="Leaf6" type="MeshInstance3D" parent="BackWall/TrailingVine2"]
+material_override = SubResource("Moss")
+position = Vector3(-0.406714,-2.052000,0.045953)
+mesh = SubResource("Mesh32")
+scale = Vector3(0.306000,0.117000,0.162000)
+rotation = Vector3(0.000000,0.150000,0.600000)
+
+
+[node name="Stem7" type="Node3D" parent="BackWall/TrailingVine2"]
+position = Vector3(-0.220874,-2.223000,0.100750)
+rotation = Vector3(0.000000,-0.503140,0.000000)
+
+[node name="Rod" type="MeshInstance3D" parent="BackWall/TrailingVine2/Stem7"]
+material_override = SubResource("Moss")
+position = Vector3(0.000000,0.000000,0.000000)
+mesh = SubResource("Mesh31")
+scale = Vector3(0.028800,0.364161,0.028800)
+rotation = Vector3(2.790928,0.000000,0.000000)
+
+
+[node name="Leaf7" type="MeshInstance3D" parent="BackWall/TrailingVine2"]
+material_override = SubResource("Moss")
+position = Vector3(-0.035033,-2.394000,0.155548)
+mesh = SubResource("Mesh32")
+scale = Vector3(0.306000,0.117000,0.162000)
+rotation = Vector3(0.000000,0.150000,-0.600000)
+
+
+[node name="TrailingVine3" type="Node3D" parent="BackWall"]
+position = Vector3(-3.390000,6.700000,-4.450000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+[node name="Stem" type="Node3D" parent="BackWall/TrailingVine3"]
+position = Vector3(0.000000,-0.171000,0.081000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+[node name="Rod" type="MeshInstance3D" parent="BackWall/TrailingVine3/Stem"]
+material_override = SubResource("Moss")
+position = Vector3(0.000000,0.000000,0.000000)
+mesh = SubResource("Mesh31")
+scale = Vector3(0.028800,0.378428,0.028800)
+rotation = Vector3(2.699218,0.000000,0.000000)
+
+
+[node name="Leaf" type="MeshInstance3D" parent="BackWall/TrailingVine3"]
+material_override = SubResource("Moss")
+position = Vector3(0.216000,-0.342000,0.162000)
+mesh = SubResource("Mesh32")
+scale = Vector3(0.306000,0.117000,0.162000)
+rotation = Vector3(0.000000,0.150000,-0.600000)
+
+
+[node name="Stem2" type="Node3D" parent="BackWall/TrailingVine3"]
+position = Vector3(0.090387,-0.513000,0.124764)
+rotation = Vector3(0.000000,1.961568,0.000000)
+
+[node name="Rod" type="MeshInstance3D" parent="BackWall/TrailingVine3/Stem2"]
+material_override = SubResource("Moss")
+position = Vector3(0.000000,0.000000,0.000000)
+mesh = SubResource("Mesh31")
+scale = Vector3(0.028800,0.393940,0.028800)
+rotation = Vector3(2.622262,0.000000,0.000000)
+
+
+[node name="Leaf2" type="MeshInstance3D" parent="BackWall/TrailingVine3"]
+material_override = SubResource("Moss")
+position = Vector3(-0.035226,-0.684000,0.087529)
+mesh = SubResource("Mesh32")
+scale = Vector3(0.306000,0.117000,0.162000)
+rotation = Vector3(0.000000,0.150000,0.600000)
+
+
+[node name="Stem3" type="Node3D" parent="BackWall/TrailingVine3"]
+position = Vector3(0.216333,-0.855000,0.010057)
+rotation = Vector3(0.000000,2.711284,0.000000)
+
+[node name="Rod" type="MeshInstance3D" parent="BackWall/TrailingVine3/Stem3"]
+material_override = SubResource("Moss")
+position = Vector3(0.000000,0.000000,0.000000)
+mesh = SubResource("Mesh31")
+scale = Vector3(0.028800,0.382138,0.028800)
+rotation = Vector3(2.679146,0.000000,0.000000)
+
+
+[node name="Leaf3" type="MeshInstance3D" parent="BackWall/TrailingVine3"]
+material_override = SubResource("Moss")
+position = Vector3(0.467893,-1.026000,-0.067416)
+mesh = SubResource("Mesh32")
+scale = Vector3(0.306000,0.117000,0.162000)
+rotation = Vector3(0.000000,0.150000,-0.600000)
+
+
+[node name="Stem4" type="Node3D" parent="BackWall/TrailingVine3"]
+position = Vector3(0.211055,-1.197000,-0.113897)
+rotation = Vector3(0.000000,-2.420736,0.000000)
+
+[node name="Rod" type="MeshInstance3D" parent="BackWall/TrailingVine3/Stem4"]
+material_override = SubResource("Moss")
+position = Vector3(0.000000,0.000000,0.000000)
+mesh = SubResource("Mesh31")
+scale = Vector3(0.028800,0.363699,0.028800)
+rotation = Vector3(2.794418,0.000000,0.000000)
+
+
+[node name="Leaf4" type="MeshInstance3D" parent="BackWall/TrailingVine3"]
+material_override = SubResource("Moss")
+position = Vector3(-0.045783,-1.368000,-0.160379)
+mesh = SubResource("Mesh32")
+scale = Vector3(0.306000,0.117000,0.162000)
+rotation = Vector3(0.000000,0.150000,0.600000)
+
+
+[node name="Stem5" type="Node3D" parent="BackWall/TrailingVine3"]
+position = Vector3(0.077753,-1.539000,-0.133135)
+rotation = Vector3(0.000000,-1.284256,0.000000)
+
+[node name="Rod" type="MeshInstance3D" parent="BackWall/TrailingVine3/Stem5"]
+material_override = SubResource("Moss")
+position = Vector3(0.000000,0.000000,0.000000)
+mesh = SubResource("Mesh31")
+scale = Vector3(0.028800,0.392595,0.028800)
+rotation = Vector3(2.628288,0.000000,0.000000)
+
+
+[node name="Leaf5" type="MeshInstance3D" parent="BackWall/TrailingVine3"]
+material_override = SubResource("Moss")
+position = Vector3(0.201290,-1.710000,-0.105890)
+mesh = SubResource("Mesh32")
+scale = Vector3(0.306000,0.117000,0.162000)
+rotation = Vector3(0.000000,0.150000,-0.600000)
+
+
+[node name="Stem6" type="Node3D" parent="BackWall/TrailingVine3"]
+position = Vector3(-0.102712,-1.881000,-0.029968)
+rotation = Vector3(0.000000,-0.858959,0.000000)
+
+[node name="Rod" type="MeshInstance3D" parent="BackWall/TrailingVine3/Stem6"]
+material_override = SubResource("Moss")
+position = Vector3(0.000000,0.000000,0.000000)
+mesh = SubResource("Mesh31")
+scale = Vector3(0.028800,0.413519,0.028800)
+rotation = Vector3(2.544632,0.000000,0.000000)
+
+
+[node name="Leaf6" type="MeshInstance3D" parent="BackWall/TrailingVine3"]
+material_override = SubResource("Moss")
+position = Vector3(-0.406714,-2.052000,0.045953)
+mesh = SubResource("Mesh32")
+scale = Vector3(0.306000,0.117000,0.162000)
+rotation = Vector3(0.000000,0.150000,0.600000)
+
+
+[node name="Stem7" type="Node3D" parent="BackWall/TrailingVine3"]
+position = Vector3(-0.220874,-2.223000,0.100750)
+rotation = Vector3(0.000000,-0.503140,0.000000)
+
+[node name="Rod" type="MeshInstance3D" parent="BackWall/TrailingVine3/Stem7"]
+material_override = SubResource("Moss")
+position = Vector3(0.000000,0.000000,0.000000)
+mesh = SubResource("Mesh31")
+scale = Vector3(0.028800,0.364161,0.028800)
+rotation = Vector3(2.790928,0.000000,0.000000)
+
+
+[node name="Leaf7" type="MeshInstance3D" parent="BackWall/TrailingVine3"]
+material_override = SubResource("Moss")
+position = Vector3(-0.035033,-2.394000,0.155548)
+mesh = SubResource("Mesh32")
+scale = Vector3(0.306000,0.117000,0.162000)
+rotation = Vector3(0.000000,0.150000,-0.600000)
+
+
+[node name="Stem8" type="Node3D" parent="BackWall/TrailingVine3"]
+position = Vector3(-0.205056,-2.565000,0.138840)
+rotation = Vector3(0.000000,1.919351,0.000000)
+
+[node name="Rod" type="MeshInstance3D" parent="BackWall/TrailingVine3/Stem8"]
+material_override = SubResource("Moss")
+position = Vector3(0.000000,0.000000,0.000000)
+mesh = SubResource("Mesh31")
+scale = Vector3(0.028800,0.355719,0.028800)
+rotation = Vector3(2.862960,0.000000,0.000000)
+
+
+[node name="Leaf8" type="MeshInstance3D" parent="BackWall/TrailingVine3"]
+material_override = SubResource("Moss")
+position = Vector3(-0.375079,-2.736000,0.122132)
+mesh = SubResource("Mesh32")
+scale = Vector3(0.306000,0.117000,0.162000)
+rotation = Vector3(0.000000,0.150000,0.600000)
+
+
+[node name="Armillary" type="Node3D" parent="BackWall"]
+position = Vector3(4.350000,0.000000,-1.650000)
+rotation = Vector3(0.000000,0.000000,0.000000)
+
+
+[node name="Ledger" parent="BackWall" instance=ExtResource("oxblood_book")]
+position = Vector3(-4.50,0.003,0.18)
+rotation = Vector3(0,0.14,0)
+
+[node name="Notebook" parent="BackWall" instance=ExtResource("teal_book")]
+position = Vector3(-4.53,0.230,0.16)
+rotation = Vector3(0,-0.08,0)
+
+[node name="Drawers" parent="ApothecaryCabinet" instance=ExtResource("cabinet")]
+position = Vector3(0,0,0)
+rotation = Vector3(0,0,0)
+
+[node name="SpecimenCloche" parent="ApothecaryCabinet" instance=ExtResource("cloche")]
+position = Vector3(-0.45,2.63,0)
+rotation = Vector3(0,0,0)
+
+[node name="IvyPot" parent="ApothecaryCabinet" instance=ExtResource("vine")]
+position = Vector3(-1.42,2.63,0.05)
+rotation = Vector3(0,0,0)
+
+[node name="Pedestal" parent="BackWall/Armillary" instance=ExtResource("stand")]
+position = Vector3(0,0,0)
+rotation = Vector3(0,0,0)
+
+[node name="CelestialRings" type="Node3D" parent="BackWall/Armillary"]
+script = ExtResource("rings")
+position = Vector3(0,0.66,0)
+rotation = Vector3(0,0,0)
+
+[node name="Spyglass" parent="BackWall" instance=ExtResource("scope")]
+position = Vector3(-4.40,0.005,1.41)
+rotation = Vector3(0,0.65,0)
+
+[node name="MoonWindow" parent="BackWall" instance=ExtResource("window")]
+position = Vector3(5.48,2.42,-5.35)
+rotation = Vector3(0,0,0)
+
+[node name="WallLantern" parent="BackWall" instance=ExtResource("lantern")]
+position = Vector3(-6.30,4.47,-5.05)
+rotation = Vector3(0,0,0)
+
+[node name="LanternLight" type="OmniLight3D" parent="BackWall"]
+position = Vector3(-6.30,5.01,-4.57)
+light_color = Color(1,0.66,0.30,1)
+light_energy = 1.1
+omni_range = 4.3
